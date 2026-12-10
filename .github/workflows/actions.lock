@@ -12,6 +12,9 @@ workflows:
         - 'actions/download-artifact@v8.0.1'
         - 'actions/setup-go@v7.0.0'
         - 'actions/upload-artifact@v7.0.1'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v2.7.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v2.7.0':
         ref: 'v2.7.0'
@@ -43,6 +46,11 @@ dependencies:
         commit: 'sha1-043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
         owner_id: 44036562
         repo_id: 192625955
+    'github/gh-actions-lock@verify/v0.5.1':
+        ref: 'verify/v0.5.1'
+        commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
+        owner_id: 9919
+        repo_id: 1217640442
     'golangci/golangci-lint-action@v9.3.0':
         ref: 'v9.3.0'
         commit: 'sha1-ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a'
